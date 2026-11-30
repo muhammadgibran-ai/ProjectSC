@@ -28,8 +28,13 @@ env/
 # Large packaged files
 *.zip
 
-# Word documents (laporan - tidak diperlukan untuk runtime)
+# Word documents & non-system files (laporan, packaging, scratch)
 *.docx
+generate_report.py
+pack_project.py
+requirements_submission.txt
+upload_to_hf.py
+jba_page_inspect.html
 
 # OS files
 .DS_Store
